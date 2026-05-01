@@ -1,0 +1,8 @@
+# Java
+*.class
+
+# macOS
+.DS_Store
+
+# misc
+*.log
